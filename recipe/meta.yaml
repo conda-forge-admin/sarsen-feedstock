@@ -1,5 +1,5 @@
 {% set name = "sarsen" %}
-{% set version = "0.9.6" %}
+{% set version = "0.9.7" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: e20a10a1e3bee965271b81c6e5663ca668bbbf8b7546ed06a2ca5d37b25470f5
+  sha256: bd8aa3196227fa20e465eb369e7e6a06364e6b700daa706456eff6518a1ad96e
 
 build:
   number: 0
